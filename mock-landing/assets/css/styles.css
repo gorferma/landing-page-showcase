@@ -1,0 +1,82 @@
+/* North & Pine — airy editorial theme (light) */
+:root{
+  --ink:#1b2b2a; --muted:#5a6c6a; --paper:#f7faf8; --card:#ffffff; --key:#0b7d6d; --key-2:#e2f1ec;
+  --radius:14px; --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial;color:var(--ink);background:var(--paper);line-height:1.6}
+img{max-width:100%;height:auto;border-radius:12px}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding:0 1.25rem}
+.section{padding:4rem 0}
+.section.alt{background:linear-gradient(0deg,#f3f6f5,#f3f6f5)}
+
+h1,h2,h3{line-height:1.2;color:var(--ink);margin:0 0 .75rem}
+h1{font-family:"Instrument Serif", Georgia, serif;font-weight:700;font-size:clamp(2.2rem,4.8vw,3.4rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+h3{font-size:1.1rem}
+.micro{font-size:.9rem;color:var(--muted)}
+
+/* Back to Showcase button */
+.back-to-showcase{position:fixed;z-index:60;left:1rem;top:1rem;padding:.5rem .85rem;border-radius:999px;background:white;border:1px solid #d7e8e1;color:var(--ink);text-decoration:none;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+@media(min-width:900px){.back-to-showcase{left:1.25rem;top:1.25rem}}
+
+/* Nav placeholder */
+.placeholder{opacity:.55;cursor:default;padding:.2rem 0}
+
+/* Header */
+.header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.8);backdrop-filter:blur(8px);border-bottom:1px solid #e9efec}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
+.brand{font-family:"Instrument Serif", Georgia, serif;font-weight:700;color:var(--ink);text-decoration:none}
+.nav{display:flex;align-items:center;gap:1rem}
+.nav a{color:var(--ink);text-decoration:none}
+.nav .btn{margin-left:.5rem}
+
+/* Hero */
+.hero{position:relative;min-height:64vh}
+.hero picture, .hero img{display:block;width:100%;height:64vh;object-fit:cover;border-radius:0}
+.hero .overlay{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1.5rem;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.25));color:white}
+.hero h1{color:white;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero p{font-size:1.1rem;margin:.25rem 0 1rem;color:#e8f5f1}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1rem}
+@media(min-width:900px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid #e7eee9;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.card .meta{padding:1rem}
+.card h3{margin:0 0 .25rem}
+
+/* Consistent crops for mixed aspect ratios */
+.card img, .gallery .grid img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.features .photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* Features split */
+.features{display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center}
+@media(min-width:980px){.features{grid-template-columns:1fr 1fr}}
+.list{margin:0;padding-left:1.1rem}
+.list li{margin:.35rem 0}
+.photo img{border-radius:18px}
+
+/* Gallery */
+.gallery .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1rem}
+@media(min-width:900px){.gallery .grid{grid-template-columns:repeat(4,1fr)}}
+
+/* CTA booking */
+.cta{background:var(--key-2);border-top:1px solid #d7e8e1;border-bottom:1px solid #d7e8e1}
+.booking{display:grid;grid-template-columns:1fr;gap:.75rem;margin:1rem 0}
+@media(min-width:760px){.booking{grid-template-columns:repeat(4,1fr)}}
+.booking label{display:grid;gap:.4rem}
+.booking input{background:white;border:1px solid #d7e8e1;border-radius:12px;padding:.75rem 1rem}
+.booking input:focus{outline:2px solid rgba(11,125,109,.3);border-color:#0b7d6d}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1rem;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid #d7e8e1;color:var(--ink);background:white}
+.btn-primary{background:var(--key);border-color:var(--key);color:#f4fffd;box-shadow:0 10px 30px rgba(11,125,109,.25)}
+.btn-primary:hover{filter:saturate(115%)}
+
+/* Footer */
+.footer{border-top:1px solid #e9efec;padding:2.5rem 0;margin-top:2rem;background:white}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1rem;align-items:center}
+@media(min-width:760px){.footer-grid{grid-template-columns:2fr 1fr 1fr}}
+.footer nav{display:flex;gap:1rem}
+.footer a{color:var(--ink);text-decoration:none}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BlockSet — No‑code landing page builder</title>
+  <meta name="description" content="Build and publish landing pages with drag‑and‑drop blocks and live analytics. No code required. Fictional demo only." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='8' width='48' height='48' rx='6' fill='%23FFD642' stroke='%23111111' stroke-width='3'/%3E%3Crect x='16' y='16' width='24' height='10' rx='4' fill='%23111111'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="back-to-showcase" href="../showcase/index.html" aria-label="Back to Showcase">← Back to Showcase</a>
+  <header class="sitehead">
+    <div class="container bar">
+      <a class="brand" href="#">BlockSet</a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="copy">
+          <p class="kicker">Fictional demo</p>
+          <h1>Build and launch pages <span class="hl">without code</span></h1>
+          <p class="lead">Drag‑and‑drop prebuilt blocks (hero, features, pricing), publish with one snippet, and see visits, clicks, and signups update in real time.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#get-started">Start free</a>
+            <a class="btn btn-plain" href="#features">See features</a>
+          </div>
+          <p class="micro muted">All brand names, data, and visuals are placeholders for portfolio demonstration only.</p>
+        </div>
+        <div class="stickers">
+          <div class="sticker s1" aria-hidden="true">NEW</div>
+          <div class="sticker s2" aria-hidden="true">FAST</div>
+          <div class="sticker s3" aria-hidden="true">NO CODE</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section blocks">
+      <div class="container grid">
+        <article class="block y">
+          <h3>Drag‑and‑drop blocks</h3>
+          <p>Stack ready sections like hero, features, and pricing — no build setup, no coding.</p>
+        </article>
+        <article class="block c">
+          <h3>Live analytics</h3>
+          <p>Watch visits, clicks, and form signups update in real time to learn what works.</p>
+        </article>
+        <article class="block m">
+          <h3>Built for teams</h3>
+          <p>Invite teammates, assign roles, and review changes with simple approvals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing">
+      <div class="container plans">
+        <div class="plan">
+          <h3>Starter</h3>
+          <p class="price">$19<span>/mo</span></p>
+          <ul>
+            <li>10k tracked events/mo</li>
+            <li>Core blocks</li>
+            <li>Email support</li>
+          </ul>
+          <a class="btn btn-primary" href="#get-started">Choose starter</a>
+        </div>
+        <div class="plan featured">
+          <div class="badge">Popular</div>
+          <h3>Studio</h3>
+          <p class="price">$39<span>/mo</span></p>
+          <ul>
+            <li>100k tracked events/mo</li>
+            <li>Advanced blocks</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn-primary" href="#get-started">Choose studio</a>
+        </div>
+        <div class="plan">
+          <h3>Scale</h3>
+          <p class="price">$99<span>/mo</span></p>
+          <ul>
+            <li>1M+ tracked events/mo</li>
+            <li>White‑label</li>
+            <li>SLA & SSO</li>
+          </ul>
+          <a class="btn btn-primary" href="#get-started">Choose scale</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="get-started" class="section cta">
+      <div class="container">
+        <form class="inline" action="#" onsubmit="return false;">
+          <input type="email" placeholder="you@company.com" required />
+          <button class="btn btn-primary" type="submit">Get early access</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sitefoot">
+    <div class="container foot">
+      <p>© <span id="year"></span> BlockSet — demo content only.</p>
+      <nav class="nav small">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

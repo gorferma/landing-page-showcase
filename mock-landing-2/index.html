@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VoltCharge — Power your EV anywhere</title>
+  <meta name="description" content="A bold, geometric product landing page for a hardware startup with crisp CTAs and spec highlights.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M36 6 12 36h16L28 58l24-30H36z' fill='%23f59e0b'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="back-to-showcase" href="../showcase/index.html" aria-label="Back to Showcase">← Back to Showcase</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#">VoltCharge</a>
+      <nav class="site-nav">
+        <a href="#specs">Specs</a>
+        <a href="#how">How it works</a>
+        <a href="#reviews">Reviews</a>
+        <span class="placeholder" aria-disabled="true">Showcase</span>
+        <a class="btn btn-ghost" href="#stores">Stores</a>
+        <a class="btn btn-primary" href="#buy">Preorder</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="copy">
+          <h1>Charge 0–80% in 24 minutes</h1>
+          <p class="lead">Portable 120kW EV charger with solar assist. Built for road trips and home backup.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#buy">Preorder now</a>
+            <a class="btn btn-ghost" href="#specs">See specs</a>
+          </div>
+          <ul class="badges">
+            <li>IP67</li>
+            <li>18kg</li>
+            <li>802.11ax</li>
+            <li>5‑year warranty</li>
+          </ul>
+          <p class="small muted" style="margin-top:10px">Demo site: product, specs, and testimonials are fictional placeholders.</p>
+        </div>
+        <div class="device">
+          <img src="assets/img/solar-charger.jpg" alt="Portable power station product photo" decoding="async" fetchpriority="high" />
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="section specs">
+      <div class="container">
+        <h2>Engineered to perform</h2>
+        <div class="spec-grid">
+          <div class="spec"><span class="kpi">120kW</span><span class="label">Peak output</span></div>
+          <div class="spec"><span class="kpi">24min</span><span class="label">0–80%*</span></div>
+          <div class="spec"><span class="kpi">18kg</span><span class="label">Carry weight</span></div>
+          <div class="spec"><span class="kpi">IP67</span><span class="label">Dust + water</span></div>
+        </div>
+        <p class="small muted">*Tested on 70kWh battery under ideal conditions.</p>
+      </div>
+    </section>
+
+    <section id="how" class="section how">
+      <div class="container steps">
+        <article>
+          <h3>1. Plug and lock</h3>
+          <p>Connect to your EV. Auto‑secure latch prevents removal while charging.</p>
+        </article>
+        <article>
+          <h3>2. Boost with sun</h3>
+          <p>Attach foldable panels for +20% faster charge in daylight.</p>
+        </article>
+        <article>
+          <h3>3. Track on app</h3>
+          <p>Control from iOS/Android. Schedule, limits, and firmware updates.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews">
+      <div class="container">
+        <h2>Loved by early testers</h2>
+        <div class="quotes" data-rotator>
+          <blockquote class="quote is-active">“A lifesaver on long trips. The build feels premium.” — Jamie</blockquote>
+          <blockquote class="quote">“We charged two cars during an outage. Worth it.” — Raul</blockquote>
+          <blockquote class="quote">“Set up in minutes. App is clean and simple.” — Heidi</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="section buy">
+      <div class="container">
+        <div class="buy-card">
+          <div>
+            <h2>Preorder VoltCharge</h2>
+            <p class="lead">Ships Q1. Free returns. Early-bird discount applied.</p>
+          </div>
+          <div class="price">$1,499</div>
+          <button class="btn btn-primary" id="preorder">Reserve</button>
+        </div>
+        <p class="small muted">30‑day money‑back guarantee. Secure checkout.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a class="logo" href="#">VoltCharge</a>
+      <nav>
+        <a href="#specs">Specs</a>
+        <a href="#how">How it works</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <p class="small muted">© <span id="year"></span> VoltCharge · Demo only — all content is fictional.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

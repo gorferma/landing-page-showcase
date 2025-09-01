@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>North & Pine — Book your next outdoor stay</title>
+  <meta name="description" content="A clean, airy landing page for a boutique hospitality brand, focused on imagery and simple booking.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6 10 58h44L32 6Z' fill='%230b7d6d'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="back-to-showcase" href="../showcase/index.html" aria-label="Back to Showcase">← Back to Showcase</a>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#">North & Pine</a>
+      <nav class="nav">
+        <a href="#stays">Stays</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#gallery">Gallery</a>
+        <span class="placeholder" aria-disabled="true">Showcase</span>
+        <a class="btn" href="#book">Book now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <picture>
+        <source srcset="assets/img/hero-mobile.jpg" media="(max-width: 640px)" />
+        <img src="assets/img/hero-desktop.jpg" alt="Cabin in the forest by a lake at dusk" decoding="async" fetchpriority="high" sizes="100vw" width="2400" height="1350" />
+      </picture>
+      <div class="overlay">
+        <h1>Quiet cabins, open skies</h1>
+        <p>Design-forward stays in the Pacific Northwest.</p>
+        <a class="btn btn-primary" href="#book">Check availability</a>
+        <p class="micro" style="margin-top:10px; opacity:.85">Fictional demo: names, images, and availability are placeholders.</p>
+      </div>
+    </section>
+
+    <section id="stays" class="section">
+      <div class="wrap">
+        <h2>Our stays</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="assets/img/frame-cabin.jpg" alt="A-frame cabin exterior" loading="lazy" decoding="async" width="1200" height="900" />
+            <div class="meta">
+              <h3>A‑frame Cabin</h3>
+              <p>Sleeps 4 · Forest view · Wood stove</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/lake-house.jpg" alt="Minimal lake house interior" loading="lazy" decoding="async" width="1200" height="900" />
+            <div class="meta">
+              <h3>Lake House</h3>
+              <p>Sleeps 6 · Lakefront · Fireplace</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/tiny-home.jpg" alt="Modern tiny home" loading="lazy" decoding="async" width="1200" height="900" />
+            <div class="meta">
+              <h3>Tiny Home</h3>
+              <p>Sleeps 2 · Mountain view · Hot tub</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="amenities" class="section alt">
+      <div class="wrap features">
+        <div>
+          <h2>What’s included</h2>
+          <ul class="list">
+            <li>Full kitchens with local coffee</li>
+            <li>Luxury linens and bath amenities</li>
+            <li>Private decks and outdoor fire pits</li>
+            <li>Self check‑in and reliable Wi‑Fi</li>
+          </ul>
+        </div>
+        <div class="photo">
+          <img src="assets/img/amenities.jpg" alt="Outdoor seating on a private deck with forest view" loading="lazy" decoding="async" width="1600" height="1200" />
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery">
+      <div class="wrap">
+        <h2>Gallery</h2>
+        <div class="grid">
+          <img src="assets/img/flower-field.jpg" alt="Flower field" loading="lazy" decoding="async" />
+          <img src="assets/img/forest-path.jpg" alt="Forest path" loading="lazy" decoding="async" />
+          <img src="assets/img/lake-sunset.jpg" alt="Lake at sunset" loading="lazy" decoding="async" />
+          <img src="assets/img/camp-fire.jpg" alt="Camp fire at night" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="section cta">
+      <div class="wrap">
+        <h2>Plan your escape</h2>
+        <form class="booking" action="#" onsubmit="return false;">
+          <label>Check‑in
+            <input type="date" required />
+          </label>
+          <label>Check‑out
+            <input type="date" required />
+          </label>
+          <label>Guests
+            <input type="number" min="1" value="2" required />
+          </label>
+          <button class="btn btn-primary" type="submit">Search dates</button>
+        </form>
+        <p class="micro">Flexible cancellation · No cleaning fees</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <a class="brand" href="#">North & Pine</a>
+      <nav>
+        <a href="#stays">Stays</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <p class="micro">© <span id="year"></span> North & Pine · Demo site — all content is fictional.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
