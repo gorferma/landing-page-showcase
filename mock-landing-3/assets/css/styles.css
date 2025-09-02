@@ -85,3 +85,9 @@ button{cursor:pointer}
 @media (min-width: 900px){
   .sitehead .brand{ margin-left: 128px; }
 }
+
+/* Small screens: place the Back button below the header and reduce logo offset */
+@media (max-width: 700px){
+  .back-to-showcase{ top: 64px; padding: 8px 10px; font-size: .9rem; }
+  .sitehead .brand{ margin-left: 12px; }
+}
