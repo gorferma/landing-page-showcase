@@ -80,8 +80,8 @@ button{cursor:pointer}
 
 /* Offset brand to avoid overlap with Back to Showcase button */
 @media (max-width: 899.98px){
-  .sitehead .brand{ margin-left: 56px; }
+  .sitehead .brand{ margin-left: 96px; }
 }
 @media (min-width: 900px){
-  .sitehead .brand{ margin-left: 72px; }
+  .sitehead .brand{ margin-left: 128px; }
 }
